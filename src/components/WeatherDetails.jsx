@@ -1,6 +1,6 @@
 function WeatherDetails({ weather }) {
-    const sunrise = new Date(weather.sys.sunrise * 1000).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-    const sunset = new Date(weather.sys.sunset * 1000).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    const sunrise = new Date((weather.sys.sunrise + weather.timezone) * 1000).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+    const sunset = new Date((weather.sys.sunset + weather.timezone) * 1000).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
 
     const details = [
         { label: "Feels Like", value: `${Math.round(weather.main.feels_like)} °C` },
