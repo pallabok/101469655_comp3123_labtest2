@@ -1,0 +1,100 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: monospace; }
+
+.app {
+  --bg: url("https://i.pinimg.com/736x/37/29/ee/3729eeec06d5346d76090921e524bdab.jpg");
+  --tint: rgba(0, 0, 0, 0);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #7A3E4E;
+  background-color: #F3EEE8;
+  background-image: linear-gradient(var(--tint), var(--tint)), var(--bg);
+  background-size: 300px;
+  background-repeat: repeat;
+}
+
+/* tint changes with the weather */
+.app.clear { --tint: rgba(255, 221, 150, 0.25); }
+.app.clouds { --tint: rgba(200, 200, 200, 0.25); }
+.app.rain, .app.drizzle { --tint: rgba(120, 160, 200, 0.25); }
+.app.thunderstorm { --tint: rgba(70, 60, 80, 0.35); }
+.app.snow { --tint: rgba(255, 255, 255, 0.4); }
+.app.mist, .app.fog, .app.haze, .app.smoke { --tint: rgba(190, 190, 200, 0.3); }
+
+h1 {
+  display: table;
+  margin: 0 auto 20px;
+  font-size: 28px;
+  background: rgba(255, 250, 246, 0.92);
+  padding: 6px 14px;
+  border-radius: 10px;
+  border: 2px dashed #C97B8E;
+}
+h1 span { color: #5E7350; }
+
+.search { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; }
+.search input {
+  padding: 10px 15px;
+  width: 250px;
+  background: rgba(255, 250, 246, 0.92);
+  color: #7A3E4E;
+  border: 2px dashed #8FA67E;
+  border-radius: 10px;
+  font-family: inherit;
+}
+.search button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #8FA67E;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: inherit;
+}
+.search button:hover { background: #5E7350; }
+
+.message {
+  display: table;
+  margin: 0 auto;
+  background: rgba(255, 250, 246, 0.92);
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 2px dashed #C97B8E;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.card, .details {
+  background: rgba(255, 250, 246, 0.92);
+  border: 2px dashed #C97B8E;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.card { width: 260px; }
+.card h2 { font-size: 24px; color: #5E7350; }
+.card img {
+  width: 100px;
+  margin: 10px 0;
+  background: rgba(143, 166, 126, 0.3);
+  border-radius: 50%;
+}
+.temp { font-size: 48px; }
+.desc { text-transform: capitalize; color: #C97B8E; font-weight: bold; }
+
+.details { flex: 1; min-width: 280px; }
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #C97B8E;
+}
+.row span:first-child { font-weight: bold; font-size: 13px; color: #5E7350; text-transform: uppercase; }
