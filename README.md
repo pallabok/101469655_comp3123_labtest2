@@ -1,6 +1,7 @@
 # Weather App - COMP 3123 Lab Test 2
 
 **Name:** Carrie Arevalo
+
 **Student ID:** 101469655
 
 **Live app:** https://101469655-comp3123-labtest2.vercel.app
@@ -42,18 +43,28 @@ I added `units=metric` so the temperature shows in Celsius. The weather icons ar
 ## Screenshots
 
 ### Home page (Toronto)
+This is what shows when the app first loads. Toronto is the default city.
+
 ![Home](screenshots/home.png)
 
 ### Searching Cebu City (rain)
+I searched Cebu City and it's raining there, so the background has a blue tint and the icon shows rain.
+
 ![Search 1](screenshots/search1.png)
 
 ### Searching Melbourne (clear sky)
+I searched Melbourne and the sky is clear, so the background has a yellow tint.
+
 ![Search 2](screenshots/search2.png)
 
 ### Error message when the city doesn't exist
+If you search a city that doesn't exist, it shows "City not found. Please try again." instead of crashing.
+
 ![Error](screenshots/error.png)
 
 ### App hosted on Vercel
+This is the app running live on Vercel.
+
 ![Vercel](screenshots/vercel.png)
 
 ## Notes
